@@ -1,0 +1,759 @@
+[
+  [
+    {
+      "$": "text_key",
+      "label": "ဈ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ဍ္ဎ",
+            "codePoints": [
+              4109,
+              4153,
+              4110
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဝ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ကျပ်",
+            "codePoints": [
+              4096,
+              4155,
+              4117,
+              4154
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဋ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ဋ္ဌ",
+            "codePoints": [
+              4107,
+              4153,
+              4108
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "multi_text_key",
+      "label": "ုံ",
+      "codePoints": [
+        4143,
+        4150
+      ],
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "င်္",
+            "codePoints": [
+              4100,
+              4154,
+              4153
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "multi_text_key",
+      "label": "ော",
+      "codePoints": [
+        4145,
+        4140
+      ],
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ေါ",
+            "codePoints": [
+              4145,
+              4139
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဪ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဩ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ရ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ၒ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဂ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ၔ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဟ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ၐ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "၏"
+    }
+  ],
+  [
+    {
+      "$": "text_key",
+      "label": "ဆ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဍ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "တ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဍ",
+            "codePoints": [
+              4111,
+              4153,
+              4109
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "တ္တ",
+            "codePoints": [
+              4112,
+              4153,
+              4112
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "တ္ထ",
+            "codePoints": [
+              4112,
+              4153,
+              4113
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "န",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဣ"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "န္တ",
+            "codePoints": [
+              4116,
+              4153,
+              4112
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "န္ထ",
+            "codePoints": [
+              4116,
+              4153,
+              4113
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "န္ဒ",
+            "codePoints": [
+              4116,
+              4153,
+              4114
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "န္ဓ",
+            "codePoints": [
+              4116,
+              4153,
+              4115
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "န္န",
+            "codePoints": [
+              4116,
+              4153,
+              4116
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "မ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "၎င်း",
+            "codePoints": [
+              4174,
+              4100,
+              4154,
+              4152
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "မ္ပ",
+            "codePoints": [
+              4121,
+              4153,
+              4117
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "မ္ဗ",
+            "codePoints": [
+              4121,
+              4153,
+              4119
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "မ္ဘ",
+            "codePoints": [
+              4121,
+              4153,
+              4120
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "မ္မ",
+            "codePoints": [
+              4121,
+              4153,
+              4121
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "အ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဤ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ပ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "၌"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ပ္ပ",
+            "codePoints": [
+              4117,
+              4153,
+              4117
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ပ္ဖ",
+            "codePoints": [
+              4117,
+              4153,
+              4118
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "က",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဥ"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "က္က",
+            "codePoints": [
+              4096,
+              4153,
+              4096
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "က္ခ",
+            "codePoints": [
+              4096,
+              4153,
+              4097
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "င",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "၍"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "င်္",
+            "codePoints": [
+              4100,
+              4154,
+              4153
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "သ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဿ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "စ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဏ"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "စ္စ",
+            "codePoints": [
+              4101,
+              4153,
+              4101
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "စ္ဆ",
+            "codePoints": [
+              4101,
+              4153,
+              4102
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဋ",
+            "codePoints": [
+              4111,
+              4153,
+              4107
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဍ",
+            "codePoints": [
+              4111,
+              4153,
+              4109
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဌ",
+            "codePoints": [
+              4111,
+              4153,
+              4108
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဎ",
+            "codePoints": [
+              4111,
+              4153,
+              4110
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဏ",
+            "codePoints": [
+              4111,
+              4153,
+              4111
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "$": "text_key",
+      "label": "◌ေ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဗ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ျ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ှ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ိ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ီ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌်",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "္"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ါ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ွ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌့",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ံ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ြ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဲ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ု",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဒ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌ူ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဓ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "◌း",
+      "popup": {
+        "relevant": [
+          {
+            "$": "multi_text_key",
+            "label": "ဏ္ဌ",
+            "codePoints": [
+              4111,
+              4153,
+              4108
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "$": "text_key",
+      "label": "ဖ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဇ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ထ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဌ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ခ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဃ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "လ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဠ"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "လ္လ",
+            "codePoints": [
+              4124,
+              4153,
+              4124
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ဘ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဎ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ည",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဉ"
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဉ္စ",
+            "codePoints": [
+              4105,
+              4153,
+              4101
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဉ္ဆ",
+            "codePoints": [
+              4105,
+              4153,
+              4102
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဉ္ဇ",
+            "codePoints": [
+              4105,
+              4153,
+              4103
+            ]
+          },
+          {
+            "$": "multi_text_key",
+            "label": "ဉ္ဈ",
+            "codePoints": [
+              4105,
+              4153,
+              4104
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ာ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဦ"
+          }
+        ]
+      }
+    },
+    {
+      "$": "text_key",
+      "label": "ယ",
+      "popup": {
+        "relevant": [
+          {
+            "$": "text_key",
+            "label": "ဧ"
+          }
+        ]
+      }
+    }
+  ]
+]
