@@ -15,7 +15,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4104
     },
     {
       "$": "text_key",
@@ -33,7 +34,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4125
     },
     {
       "$": "text_key",
@@ -50,7 +52,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4107
     },
     {
       "$": "multi_text_key",
@@ -100,10 +103,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဩ"
+            "label": "ဩ",
+            "code": 4137
           }
         ]
-      }
+      },
+      "code": 4138
     },
     {
       "$": "text_key",
@@ -112,10 +117,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ၒ"
+            "label": "ၒ",
+            "code": 4178
           }
         ]
-      }
+      },
+      "code": 4123
     },
     {
       "$": "text_key",
@@ -124,10 +131,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ၔ"
+            "label": "ၔ",
+            "code": 4180
           }
         ]
-      }
+      },
+      "code": 4098
     },
     {
       "$": "text_key",
@@ -136,14 +145,17 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ၐ"
+            "label": "ၐ",
+            "code": 4176
           }
         ]
-      }
+      },
+      "code": 4127
     },
     {
       "$": "text_key",
-      "label": "၏"
+      "label": "၏",
+      "code": 4175
     }
   ],
   [
@@ -154,10 +166,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဍ"
+            "label": "ဍ",
+            "code": 4109
           }
         ]
-      }
+      },
+      "code": 4102
     },
     {
       "$": "text_key",
@@ -192,7 +206,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4112
     },
     {
       "$": "text_key",
@@ -201,7 +216,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဣ"
+            "label": "ဣ",
+            "code": 4131
           },
           {
             "$": "multi_text_key",
@@ -249,7 +265,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4116
     },
     {
       "$": "text_key",
@@ -303,7 +320,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4121
     },
     {
       "$": "text_key",
@@ -312,10 +330,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဤ"
+            "label": "ဤ",
+            "code": 4132
           }
         ]
-      }
+      },
+      "code": 4129
     },
     {
       "$": "text_key",
@@ -324,7 +344,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "၌"
+            "label": "၌",
+            "code": 4172
           },
           {
             "$": "multi_text_key",
@@ -345,7 +366,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4117
     },
     {
       "$": "text_key",
@@ -354,7 +376,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဥ"
+            "label": "ဥ",
+            "code": 4133
           },
           {
             "$": "multi_text_key",
@@ -375,7 +398,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4096
     },
     {
       "$": "text_key",
@@ -384,7 +408,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "၍"
+            "label": "၍",
+            "code": 4173
           },
           {
             "$": "multi_text_key",
@@ -396,7 +421,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4100
     },
     {
       "$": "text_key",
@@ -405,10 +431,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဿ"
+            "label": "ဿ",
+            "code": 4159
           }
         ]
-      }
+      },
+      "code": 4126
     },
     {
       "$": "text_key",
@@ -417,7 +445,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဏ"
+            "label": "ဏ",
+            "code": 4111
           },
           {
             "$": "multi_text_key",
@@ -483,7 +512,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4101
     }
   ],
   [
@@ -494,10 +524,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဗ"
+            "label": "ဗ",
+            "code": 4119
           }
         ]
-      }
+      },
+      "code": 4145
     },
     {
       "$": "text_key",
@@ -506,10 +538,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ှ"
+            "label": "ှ",
+            "code": 4158
           }
         ]
-      }
+      },
+      "code": 4155
     },
     {
       "$": "text_key",
@@ -518,10 +552,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ီ"
+            "label": "ီ",
+            "code": 4142
           }
         ]
-      }
+      },
+      "code": 4141
     },
     {
       "$": "text_key",
@@ -530,10 +566,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "္"
+            "label": "္",
+            "code": 4153
           }
         ]
-      }
+      },
+      "code": 4154
     },
     {
       "$": "text_key",
@@ -542,10 +580,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ွ"
+            "label": "ွ",
+            "code": 4157
           }
         ]
-      }
+      },
+      "code": 4139
     },
     {
       "$": "text_key",
@@ -554,10 +594,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ံ"
+            "label": "ံ",
+            "code": 4150
           }
         ]
-      }
+      },
+      "code": 4151
     },
     {
       "$": "text_key",
@@ -566,10 +608,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဲ"
+            "label": "ဲ",
+            "code": 4146
           }
         ]
-      }
+      },
+      "code": 4156
     },
     {
       "$": "text_key",
@@ -578,10 +622,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဒ"
+            "label": "ဒ",
+            "code": 4114
           }
         ]
-      }
+      },
+      "code": 4143
     },
     {
       "$": "text_key",
@@ -590,10 +636,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဓ"
+            "label": "ဓ",
+            "code": 4115
           }
         ]
-      }
+      },
+      "code": 4144
     },
     {
       "$": "text_key",
@@ -610,7 +658,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4152
     }
   ],
   [
@@ -621,10 +670,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဇ"
+            "label": "ဇ",
+            "code": 4103
           }
         ]
-      }
+      },
+      "code": 4118
     },
     {
       "$": "text_key",
@@ -633,10 +684,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဌ"
+            "label": "ဌ",
+            "code": 4108
           }
         ]
-      }
+      },
+      "code": 4113
     },
     {
       "$": "text_key",
@@ -645,10 +698,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဃ"
+            "label": "ဃ",
+            "code": 4099
           }
         ]
-      }
+      },
+      "code": 4097
     },
     {
       "$": "text_key",
@@ -657,7 +712,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဠ"
+            "label": "ဠ",
+            "code": 4128
           },
           {
             "$": "multi_text_key",
@@ -669,7 +725,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4124
     },
     {
       "$": "text_key",
@@ -678,10 +735,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဎ"
+            "label": "ဎ",
+            "code": 4110
           }
         ]
-      }
+      },
+      "code": 4120
     },
     {
       "$": "text_key",
@@ -690,7 +749,8 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဉ"
+            "label": "ဉ",
+            "code": 4105
           },
           {
             "$": "multi_text_key",
@@ -729,7 +789,8 @@
             ]
           }
         ]
-      }
+      },
+      "code": 4106
     },
     {
       "$": "text_key",
@@ -738,10 +799,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဦ"
+            "label": "ဦ",
+            "code": 4134
           }
         ]
-      }
+      },
+      "code": 4140
     },
     {
       "$": "text_key",
@@ -750,10 +813,12 @@
         "relevant": [
           {
             "$": "text_key",
-            "label": "ဧ"
+            "label": "ဧ",
+            "code": 4135
           }
         ]
-      }
+      },
+      "code": 4122
     }
   ]
 ]
