@@ -70,28 +70,28 @@ class BurmeseCombiner : Combiner {
 
     private fun convertSegment(segment: String): String {
         if (segment.isEmpty()) return ""
-        val cps = segment.map { it.code }.toMutableList()
-        val hasE = cps.removeAll { it == 0x1031 || it == 0x200C }
+        val cps = segment.map { it.code }.filter { it != 0x200C }.toMutableList()
         val firstBase = cps.indexOfFirst(::isBase)
         if (firstBase < 0) return segment
-        val basePart = cps.take(firstBase + 1)
+        val hasPrebaseE = cps.take(firstBase).any { it == 0x1031 }
+        val basePart = listOf(cps[firstBase])
         val marks = cps.drop(firstBase + 1).toMutableList()
+        if (hasPrebaseE) marks.add(0x1031)
         marks.sortWith(compareBy { markOrder(it) })
         val result = StringBuilder()
         basePart.forEach(result::appendCodePoint)
         marks.forEach(result::appendCodePoint)
-        if (hasE) result.appendCodePoint(0x1031)
         return result.toString()
     }
 
     private fun isBase(cp: Int): Boolean = cp in 0x1000..0x102A || cp == 0x103F
 
     private fun markOrder(cp: Int): Int = when (cp) {
-        0x1031 -> 5
         0x103B -> 10
         0x103C -> 20
         0x103D -> 30
         0x103E -> 40
+        0x1031 -> 45
         0x102D, 0x102E -> 50
         0x102F, 0x1030 -> 60
         0x1032, 0x1036 -> 70
