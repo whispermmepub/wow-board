@@ -51,6 +51,13 @@ class BurmeseCombiner : Combiner {
         val segment = StringBuilder()
         input.forEach { ch ->
             val cp = ch.code
+            // MBoard treats ေ as the start of a new syllable. This is
+            // essential when it is typed before the following consonant:
+            // မ + ေ + ပ must render as မ + ပြေ, not မေ + ပြ.
+            if (cp == 0x1031 && segment.any { isBase(it.code) }) {
+                out.append(convertSegment(segment.toString()))
+                segment.setLength(0)
+            }
             if (isBase(cp) && segment.any { isBase(it.code) } && segment.lastCodePoint() != 0x1039) {
                 out.append(convertSegment(segment.toString()))
                 segment.setLength(0)
