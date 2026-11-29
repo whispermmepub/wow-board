@@ -1,3 +1,60 @@
+# wow-board
+
+**HeliBoard with built-in Myanmar (မြန်မာ) keyboard support and persistent clipboard history.**
+
+wow-board is a public community build based on [HeliBoard](https://github.com/HeliBorg/HeliBoard), an open-source Android keyboard based on AOSP LatinIME. This fork adds a selectable Myanmar Unicode keyboard, a bundled Myanmar suggestion dictionary, and a clipboard-history default that keeps copied items until the user removes them.
+
+## What was added
+
+| Area | wow-board behavior |
+| --- | --- |
+| Myanmar language | Select `Myanmar (မြန်မာ)` / `my-MM` from HeliBoard Languages. |
+| Keyboard layout | Myanmar Unicode / Myanmar3-style rows with Myanmar letters, combining marks, digits, punctuation, and symbols. |
+| Suggestions | Bundled `main_my.dict` with approximately 585 curated/common Myanmar entries and words extracted from the bundled Myanmar locale resources. |
+| Clipboard | History is enabled by default and retention defaults to **No limit**; old clips remain available from the Clipboard toolbar until removed. |
+
+## Download and install
+
+Download the latest APK from the [wow-board Releases](https://github.com/whispermmepub/wow-board/releases). Enable installation from the download source if Android asks, then install the APK.
+
+After installation, enable HeliBoard in **Android Settings → System → Keyboard → On-screen keyboard**. Open HeliBoard settings, enable **Myanmar (မြန်မာ)** under Languages, and switch languages using the language key or the space-bar gesture. Open the Clipboard toolbar button to browse and paste older copied items; long-press an item to pin it.
+
+The current release APK uses the debug application ID `helium314.keyboard.debug`, so it can be installed alongside the original HeliBoard package. Android may show the normal debug-install warning.
+
+## Clipboard history behavior
+
+The default clipboard retention was changed from 10 minutes to unlimited (`No limit`). Text clips remain available until manually deleted. Pinned clips remain at the top when the pinned-first option is enabled. Images and other files continue to follow the separate clipboard file-size setting.
+
+If an existing installation retains the old preference, open **Settings → Clipboard history → Retention time** and choose **No limit** once; Android keeps preference values across upgrades.
+
+## Build from source
+
+The recommended environment is JDK 17, Android SDK API 37, Android NDK `28.0.13004108`, and internet access for the first Gradle dependency download. Set `sdk.dir` in `local.properties` or export `ANDROID_SDK_ROOT`, then run:
+
+```bash
+export JAVA_HOME=/path/to/jdk-17
+./gradlew :app:assembleDebug
+```
+
+The APK is produced at `app/build/outputs/apk/debug/HeliBoard_4.3-beta2-debug.apk`. Before committing, run `git diff --check`.
+
+## Myanmar implementation files
+
+- `app/src/main/assets/layouts/main/myanmar3.txt` — Myanmar main keyboard rows.
+- `app/src/main/assets/locale_key_texts/my.txt` — Myanmar popup punctuation and labels.
+- `app/src/main/res/xml/method.xml` — selectable `my-MM` IME subtype.
+- `app/src/main/res/xml/spellchecker.xml` — Myanmar spellchecker subtype registration.
+- `app/src/main/assets/dicts/main_my.dict` — bundled AOSP binary suggestion dictionary.
+- `CHANGELOG.md` — wow-board change summary.
+
+The bundled dictionary is intentionally conservative rather than silently using an unrelated language dictionary. A larger user-provided Myanmar wordlist can still be added through HeliBoard dictionary settings.
+
+## Project status
+
+The Myanmar layout, subtype registration, dictionary asset, and clipboard default were built into an installable APK and verified in the APK archive. The remaining upstream HeliBoard features and documentation are retained below.
+
+---
+
 # HeliBoard
 HeliBoard is a privacy-conscious and customizable open-source keyboard, based on AOSP / OpenBoard.
 Does not use internet permission, and thus is 100% offline.
